@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">NEXA AI</string>
+    <string name="engine_subtitle">Android Engine · v1.0</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_console">Console</string>
+
+    <string name="hero_tagline">Native companion runtime bridging the NEXA AI web assistant with secure on-device capabilities.</string>
+    <string name="action_open_assistant">Open NEXA Assistant</string>
+    <string name="action_voice_diagnostics">Voice Diagnostics</string>
+    <string name="action_discover_apps">App Discovery</string>
+    <string name="action_permissions_logs">Permissions &amp; Logs</string>
+
+    <string name="webview_origin_locked">Origin Locked</string>
+    <string name="webview_origin_untrusted">Blocked Origin</string>
+    <string name="webview_bridge_inspector">Bridge Inspector</string>
+    <string name="webview_reload">Reload Page</string>
+    <string name="webview_go_home">Return to NEXA PWA</string>
+
+    <string name="apps_search_hint">Search installed apps or package ID</string>
+    <string name="apps_refresh">Refresh Apps</string>
+    <string name="apps_launch">Launch</string>
+    <string name="apps_empty_title">No matching apps found</string>
+    <string name="apps_empty_body">Try another filter or clear your search query.</string>
+
+    <string name="console_tab_voice">Voice</string>
+    <string name="console_tab_permissions">Permissions</string>
+    <string name="console_tab_logs">Logs</string>
+
+    <string name="tts_title">Text-to-Speech Test</string>
+    <string name="tts_default_sample">NEXA AI Android Engine version 1.0 is initialized and ready on this device.</string>
+    <string name="tts_speak">Speak</string>
+    <string name="tts_stop">Stop</string>
+
+    <string name="stt_title">Speech Recognizer Test</string>
+    <string name="stt_start">Start Listening</string>
+    <string name="stt_stop">Stop Listening</string>
+    <string name="stt_grant_mic">Grant Microphone</string>
+
+    <string name="logs_clear">Clear Logs</string>
+    <string name="logs_copy">Copy Logs</string>
+    <string name="logs_empty">No activity logs match this filter.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "NEXA AI",
+  "description": "Native Android companion engine for the NEXA AI PWA featuring a hardened WebView bridge, voice diagnostics, safe app discovery, permission dashboard, and activity logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
